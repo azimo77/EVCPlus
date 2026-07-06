@@ -1,3 +1,6 @@
+// name: hibo daahir ahmed//
+//ID:C1240163//
+
 import java.util.Scanner;
 
 public class EVC {
